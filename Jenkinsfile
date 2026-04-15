@@ -10,7 +10,7 @@ pipeline {
 
         stage('Checkout') {
             steps {
-                git branch: 'main', url: 'https://github.com/Cipherun/Selenium-automation-3.git'
+                git branch: 'main', url: 'https://github.com/Cipherun/Selenium-automation-2.git'
             }
         }
 
